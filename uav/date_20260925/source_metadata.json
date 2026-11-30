@@ -1,0 +1,75 @@
+{
+  "date_user_supplied": "20260925",
+  "source_name": "オルソモザイク2 - 境界線.data(4).tif",
+  "sha256": "7d5e06ea4170f01aa66c30f1b2041bec1bc5bdb00832037cb937f57b1168cc60",
+  "shape": [
+    2548,
+    1251
+  ],
+  "resolution": [
+    0.07061350065743213,
+    0.07061350065743213
+  ],
+  "bounds": [
+    255117.14384560805,
+    3985240.436858793,
+    255205.4813349305,
+    3985420.360058468
+  ],
+  "transform": [
+    0.07061350065743213,
+    0.0,
+    255117.14384560805,
+    0.0,
+    -0.07061350065743213,
+    3985420.360058468,
+    0.0,
+    0.0,
+    1.0
+  ],
+  "crs": "EPSG:32654",
+  "band_descriptions": [
+    "Green",
+    "Red",
+    "Red edge",
+    "NIR",
+    "Alpha"
+  ],
+  "file_tags": {
+    "TIFFTAG_SOFTWARE": "Pix4Dfields 2.12.1 (13ef291808)",
+    "TIFFTAG_DATETIME": "2026:09:24 22:18:36",
+    "AREA_OR_POINT": "Area"
+  },
+  "native_valid_pixels": 3123857,
+  "native_NDVI_percentiles": [
+    0.4272487459218495,
+    0.6021462699528564,
+    0.6913666732346585,
+    0.753855811073316,
+    0.8326778921393468
+  ],
+  "native_sum_half_median": 0.0017752043640939519,
+  "counts": {
+    "1": {
+      "total_nonoverlap_blocks": 3187548,
+      "valid_blocks": 3123857,
+      "sampled": 1000
+    },
+    "2": {
+      "total_nonoverlap_blocks": 796250,
+      "valid_blocks": 780043,
+      "sampled": 1000
+    },
+    "4": {
+      "total_nonoverlap_blocks": 198744,
+      "valid_blocks": 194543,
+      "sampled": 1000
+    },
+    "8": {
+      "total_nonoverlap_blocks": 49608,
+      "valid_blocks": 48384,
+      "sampled": 1000
+    }
+  },
+  "common_scale": 0.001694019476417452
+}
